@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "title": "Jefferson Gustavo Aguilar Salazar — Software Engineer | Full-Stack & Backend",
+    "description": "Resume of Jefferson Gustavo Aguilar Salazar: Full-Stack & Backend Software Engineer specialized in React, TypeScript, Node.js, Python (Django), Offline-First architectures, and REST APIs."
+  },
+  "ui": {
+    "sectionBadge": "SECTION",
+    "nav": {
+      "ariaMain": "Main navigation",
+      "ariaMobile": "Mobile navigation",
+      "profile": "Profile",
+      "experience": "Experience",
+      "education": "Education & PDFs",
+      "skills": "Skills",
+      "contact": "Contact",
+      "downloadShort": "CV A4",
+      "generatingShort": "Generating...",
+      "downloadMobile": "Download CV (A4)",
+      "generatingMobile": "Generating A4 CV...",
+      "switchToLight": "Switch to light mode",
+      "switchToDark": "Switch to dark mode",
+      "switchLanguage": "Switch language",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "hero": {
+      "downloadPdf": "Download CV as PDF (A4)",
+      "generatingPdf": "Generating A4 CV...",
+      "viewProjects": "View experience & projects",
+      "viewDocuments": "View degrees & certificates",
+      "portraitAlt": "Editorial portrait of {{name}}"
+    },
+    "experience": {
+      "filterAria": "Filter experience and projects",
+      "filterAll": "Full Track Record",
+      "filterWork": "Professional Experience",
+      "filterProjects": "Featured Projects",
+      "currentBadge": "Current"
+    },
+    "education": {
+      "viewDocument": "View document",
+      "filterAria": "Filter documents and certificates",
+      "filterAll": "All",
+      "filterDegree": "Degrees",
+      "filterCertification": "Certifications",
+      "filterHonor": "Honors",
+      "viewImage": "View image",
+      "viewPdf": "View PDF",
+      "verify": "Verify",
+      "download": "Download"
+    },
+    "contact": {
+      "directChannels": "Direct channels",
+      "emailLabel": "Email address",
+      "phoneLabel": "Phone",
+      "locationLabel": "Location",
+      "profilesLabel": "Professional profiles",
+      "copy": "Copy",
+      "copied": "Copied",
+      "ctaBadge": "Editorial A4 format",
+      "downloadPdf": "Download CV as PDF (A4)",
+      "buildingPdf": "Building A4 document..."
+    },
+    "modal": {
+      "verifyBadge": "Verify credential",
+      "openTab": "Open in new tab",
+      "download": "Download",
+      "closeAria": "Close document viewer",
+      "loading": "Loading document...",
+      "mobileHint": "If your mobile browser does not render the embedded PDF, use «Open in new tab» or «Download»."
+    },
+    "footer": {
+      "subtitle": "Editorial Curriculum Vitae",
+      "backToTop": "Back to top"
+    },
+    "errors": {
+      "pdfGeneration": "Could not generate the PDF right now. Please reload the page and try again."
+    }
+  },
+  "cv": {
+    "profile": {
+      "fullName": "Jefferson Gustavo Aguilar Salazar",
+      "shortName": "Jefferson Aguilar",
+      "initials": "JA",
+      "headline": "Software Engineer | Full-Stack & Backend Developer",
+      "subheadline": "React · TypeScript · Node.js · Python (Django) · Offline-First Architectures & REST APIs",
+      "location": "Milagro, Guayas, Ecuador",
+      "availability": "Available for software engineering projects and Full-Stack / Backend roles",
+      "photo": "images/foto_2026623203534.jpg",
+      "photoCaptionLeft": "FULL-STACK & BACKEND",
+      "photoCaptionRight": "OFFLINE-FIRST · AI",
+      "pdfFileName": "CV_Jefferson_Aguilar_EN.pdf",
+      "onlineCvUrl": "https://jaguilars5.github.io/CV/",
+      "heroIntro": "Software Engineer with over 2.5 years of professional experience building production web, desktop, and mobile applications, focused on scalable REST APIs, offline-first synchronization, and applied computer vision.",
+      "summaryTitle": "Professional Profile",
+      "summarySubtitle": "Production-grade software engineering: resilient backends, cross-platform clients, and applied AI systems.",
+      "summaryParagraphs": [
+        "Software Engineer with over 2.5 years of professional experience developing end-to-end web, desktop, and mobile applications. Specialized in building scalable backend services, REST APIs, and enterprise systems using TypeScript, Node.js (Express), Python (Django), and reactive interfaces with React and React Native.",
+        "Currently part of the engineering team at TUESTU S.A.S, contributing to the architecture and evolution of a cross-platform Point-of-Sale (POS), inventory, and operations suite in production—implementing offline-first synchronization (SQLite), real-time communication with Socket.IO, and launching modules for clinical laboratories."
+      ],
+      "pillars": [
+        {
+          "tag": "01 · BACKEND & APIS",
+          "title": "Scalable & real-time services",
+          "description": "Design of REST APIs and services in Node.js, Express, TypeScript, Django REST Framework, and Socket.IO with asynchronous processing via Celery and Redis."
+        },
+        {
+          "tag": "02 · OFFLINE-FIRST",
+          "title": "Resilient cross-platform apps",
+          "description": "Web, desktop (Electron), and mobile (React Native / Expo) clients with local persistence in SQLite and PouchDB/CouchDB synchronized with PostgreSQL."
+        },
+        {
+          "tag": "03 · APPLIED AI",
+          "title": "Computer vision & predictive analytics",
+          "description": "Training and deployment of CNN models (TensorFlow Lite), custom object detection (PyTorch / Grounding DINO), and predictive models (Random Forest)."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "2.5+",
+          "label": "Years shipping production software"
+        },
+        {
+          "value": "3+",
+          "label": "Platforms: Web, Desktop & Mobile"
+        },
+        {
+          "value": "3",
+          "label": "Open-source AI & Offline-First projects"
+        },
+        {
+          "value": "EN / ES",
+          "label": "Bilingual, ATS-ready curriculum"
+        }
+      ]
+    },
+    "experience": {
+      "sectionNumber": "02",
+      "sectionTitle": "Experience & Projects",
+      "sectionSubtitle": "Professional track record in production enterprise software alongside applied engineering projects.",
+      "items": [
+        {
+          "id": "tuestu-swe",
+          "category": "work",
+          "categoryLabel": "Professional Experience",
+          "role": "Software Engineer",
+          "organization": "TUESTU S.A.S",
+          "location": "Milagro, Guayas, Ecuador · On-site",
+          "period": "Apr 2024 — Present",
+          "current": true,
+          "summary": "End-to-end development and maintenance of production enterprise systems for commercial management, Point-of-Sale (POS), inventory, and clinical laboratories.",
+          "achievements": [
+            "Backend & Architecture (EPIKO-SERVER): Designed REST APIs and services using Node.js, Express, TypeScript, and Socket.IO, implementing offline-first synchronization with SQLite.",
+            "Cross-Platform Frontend (EPIKO): Built modular, reactive user interfaces with React, TypeScript, and Electron.",
+            "Clinical Laboratory Module in Production: End-to-end development and rollout of the first operational release for clinical labs (order management, exam templates, partial deliveries, and PDF receipt generation with QR validation)."
+          ],
+          "tags": [
+            "TypeScript",
+            "Node.js",
+            "Express.js",
+            "React",
+            "Electron",
+            "Socket.IO",
+            "SQLite",
+            "PostgreSQL",
+            "CouchDB"
+          ]
+        },
+        {
+          "id": "project-edumanage",
+          "category": "projects",
+          "categoryLabel": "Capstone Project",
+          "role": "EduManage — Offline-First Academic & Predictive Platform",
+          "organization": "Capstone Project · Universidad Estatal de Milagro",
+          "location": "Web & Mobile · Open Source",
+          "period": "Featured Project",
+          "summary": "Web and mobile academic management platform featuring offline-first synchronization and predictive analytics for early detection of student dropout.",
+          "achievements": [
+            "Offline-first mobile app built with React Native (Expo) and local SQLite persistence synced to PostgreSQL.",
+            "Administrative dashboard built in React, TypeScript, and Redux Toolkit backed by a modular Django REST Framework API with Celery and Redis.",
+            "Integrated Random Forest predictive analytics pipeline to surface early student dropout risk indicators."
+          ],
+          "tags": [
+            "React Native",
+            "React",
+            "TypeScript",
+            "Redux Toolkit",
+            "Django REST Framework",
+            "PostgreSQL",
+            "Celery",
+            "Redis",
+            "Random Forest",
+            "Docker"
+          ],
+          "link": {
+            "label": "View GitHub repository",
+            "url": "https://github.com/Jaguilars5/EduManage"
+          }
+        },
+        {
+          "id": "project-autopay",
+          "category": "projects",
+          "categoryLabel": "Featured Project",
+          "role": "AutoPay — Automated POS System with Computer Vision & QR Payments",
+          "organization": "Personal Project · Computer Vision & POS",
+          "location": "Web · Open Source",
+          "period": "Featured Project",
+          "summary": "Modular web POS, inventory, and analytics platform built with Django and Tailwind CSS that automates checkout via visual product recognition and dynamic QR code payment generation.",
+          "achievements": [
+            "Curated a custom product dataset with Grounding DINO-assisted labeling for automated retail checkout.",
+            "Trained object detection models from scratch in PyTorch and integrated inference into the live billing workflow.",
+            "Implemented dynamic QR payment generation, inventory control, and operational analytics dashboards."
+          ],
+          "tags": [
+            "Python",
+            "Django",
+            "PyTorch",
+            "Grounding DINO",
+            "Tailwind CSS",
+            "PostgreSQL",
+            "JavaScript"
+          ],
+          "link": {
+            "label": "View GitHub repository",
+            "url": "https://github.com/Jaguilars5/autopayproject"
+          }
+        },
+        {
+          "id": "project-agroscan",
+          "category": "projects",
+          "categoryLabel": "Featured Project",
+          "role": "AgroScan — Offline Agricultural Pathology Classifier",
+          "organization": "Personal Project · Mobile AI",
+          "location": "Mobile · Open Source",
+          "period": "Featured Project",
+          "summary": "Cross-platform mobile application built in React Native (Expo) and TypeScript to diagnose coffee leaf diseases completely offline.",
+          "achievements": [
+            "Curated a custom image dataset and trained convolutional neural network (CNN) models in Python.",
+            "Optimized and converted models to TensorFlow Lite for fast on-device inference without internet connectivity.",
+            "Designed a field-ready mobile interface in React Native and TypeScript tailored for low-connectivity agricultural environments."
+          ],
+          "tags": [
+            "React Native",
+            "Expo",
+            "TypeScript",
+            "Python",
+            "TensorFlow Lite",
+            "CNN",
+            "Offline AI"
+          ],
+          "link": {
+            "label": "View GitHub repository",
+            "url": "https://github.com/Jaguilars5/AgroScan"
+          }
+        }
+      ]
+    },
+    "education": {
+      "sectionNumber": "03",
+      "sectionTitle": "Education & Credentials",
+      "sectionSubtitle": "University degree in Software Engineering, AWS Cloud certification, and hackathon certificates available for preview and download.",
+      "items": [
+        {
+          "id": "unemi-swe",
+          "degree": "B.S. in Software Engineering",
+          "institution": "Universidad Estatal de Milagro (UNEMI)",
+          "location": "Milagro, Guayas, Ecuador",
+          "period": "Registered: Sep 14, 2026",
+          "status": "Undergraduate Degree · National",
+          "description": "Comprehensive university training in Information and Communication Technologies (ICT), focused on software architecture, cross-platform development, databases, and predictive analytics.",
+          "highlights": [
+            "SNIESE Registration No. 1024-2026-3453038 (Ministry of Education, Sports and Culture of Ecuador).",
+            "Capstone project: EduManage — Offline-first academic and predictive platform using React Native, Django REST Framework, and Random Forest.",
+            "Core technical proficiency across TypeScript, Node.js, Python, Django, React, Docker, PostgreSQL, and Socket.IO."
+          ],
+          "documentId": "doc-titulo-ingenieria"
+        },
+        {
+          "id": "aws-cloud",
+          "degree": "AWS Academy Graduate — Introduction to Cloud Semester 1",
+          "institution": "AWS Academy (Amazon Web Services)",
+          "location": "Online",
+          "period": "Sep 17, 2024",
+          "status": "Cloud Training · 60 hours",
+          "description": "Official cloud computing fundamentals program covering AWS global infrastructure, core services, security, and cloud architecture concepts.",
+          "highlights": [
+            "60-hour completion certificate in AWS Cloud fundamentals.",
+            "Verifiable digital badge on Credly (credly.com/go/zFvGr3qQ)."
+          ],
+          "documentId": "doc-aws-cloud"
+        }
+      ]
+    },
+    "documents": {
+      "sectionTitle": "Documents & Certifications",
+      "sectionSubtitle": "Click «View PDF» to inspect each credential in the built-in viewer or download it directly.",
+      "items": [
+        {
+          "id": "doc-titulo-ingenieria",
+          "title": "Degree Registration Certificate — Software Engineering",
+          "category": "degree",
+          "categoryLabel": "Undergraduate Degree",
+          "issuer": "Ministry of Education, Sports and Culture (MINEDEC) · SNIESE — UNEMI",
+          "date": "Sep 14, 2026",
+          "credentialId": "SNIESE 1024-2026-3453038",
+          "fileName": "titulo-ingenieria-software.pdf",
+          "filePath": "documents/titulo-ingenieria-software.pdf",
+          "description": "Official national registration certificate for the B.S. in Software Engineering awarded by Universidad Estatal de Milagro (UNEMI) in the field of ICT. Verifiable at www.educacionsuperior.gob.ec."
+        },
+        {
+          "id": "doc-aws-cloud",
+          "title": "AWS Academy Graduate — Introduction to Cloud Semester 1",
+          "category": "certification",
+          "categoryLabel": "Cloud Certification",
+          "issuer": "AWS Academy (Amazon Web Services)",
+          "date": "Sep 17, 2024",
+          "credentialId": "60 hours · Credly",
+          "fileName": "certificado-aws.pdf",
+          "filePath": "documents/certificado-aws.pdf",
+          "verifyUrl": "https://www.credly.com/go/zFvGr3qQ",
+          "description": "Official completion certificate and digital badge (60 hours) in AWS Academy cloud computing fundamentals."
+        },
+        {
+          "id": "doc-hackathon-start-hack",
+          "title": "Road to START Hack — Participation Certificate",
+          "category": "certification",
+          "categoryLabel": "Certification · Hackathon",
+          "issuer": "ESPOL (i3lab) & START Quito",
+          "date": "Ecuador",
+          "credentialId": "START Hack Ecuador",
+          "fileName": "hackathon-road-to-start-hack-espol.pdf",
+          "filePath": "documents/hackathon-road-to-start-hack-espol.pdf",
+          "description": "Certificate of participation in Road to START Hack, the Ecuadorian edition of Europe's leading entrepreneurial hackathon co-organized by i3lab ESPOL and START Quito, tackling real-world industry challenges."
+        },
+        {
+          "id": "doc-hackathon-innovailab",
+          "title": "InnovaILab University Hackathon — Outstanding Participation Diploma",
+          "category": "certification",
+          "categoryLabel": "Certification · AI Hackathon",
+          "issuer": "InnovaiTech by Misión Ecuador · UNEMI · IDB (BID)",
+          "date": "Jan 16–18",
+          "credentialId": "UNEMI · IDB · Misión Ecuador",
+          "fileName": "hackathon-innovailab-bid-unemi.pdf",
+          "filePath": "documents/hackathon-innovailab-bid-unemi.pdf",
+          "description": "Diploma awarded in recognition of outstanding participation in the InnovaILab University Hackathon, organized by InnovaiTech by Misión Ecuador with the support of UNEMI and the Inter-American Development Bank (IDB)."
+        },
+        {
+          "id": "doc-hackathon-tech-for-green",
+          "title": "First Hackathon 2024 «Tech for Green» — Outstanding Participation",
+          "category": "certification",
+          "categoryLabel": "Certification · Hackathon",
+          "issuer": "Universidad Estatal de Milagro (UNEMI) — FACI",
+          "date": "Nov 15, 2024",
+          "credentialId": "UNEMI · Software Engineering",
+          "fileName": "hackathon-tech-for-green-unemi-2024.pdf",
+          "filePath": "documents/hackathon-tech-for-green-unemi-2024.pdf",
+          "description": "Certificate recognizing outstanding participation in the First Hackathon 2024 «Tech for Green» (Nov 14–15, 2024), building innovative software engineering solutions at UNEMI's Faculty of Sciences and Engineering (FACI)."
+        }
+      ]
+    },
+    "skills": {
+      "sectionNumber": "04",
+      "sectionTitle": "Technical Skills",
+      "sectionSubtitle": "Proven stack across full-stack engineering, production backends, offline-first architectures, and applied AI.",
+      "primaryTitle": "Full-Stack & Data Engineering",
+      "primary": [
+        {
+          "group": "Frontend & Mobile",
+          "items": [
+            "React",
+            "TypeScript",
+            "JavaScript (ES6+)",
+            "React Native (Expo)",
+            "Electron",
+            "Enact",
+            "Redux Toolkit",
+            "Tailwind CSS"
+          ]
+        },
+        {
+          "group": "Backend & APIs",
+          "items": [
+            "Node.js",
+            "Express.js",
+            "Python",
+            "Django",
+            "Django REST Framework",
+            "Socket.IO",
+            "RESTful APIs"
+          ]
+        },
+        {
+          "group": "Databases",
+          "items": [
+            "PostgreSQL",
+            "SQLite",
+            "CouchDB",
+            "PouchDB",
+            "SQL Server",
+            "Firebase"
+          ]
+        }
+      ],
+      "secondaryTitle": "Architecture, DevOps & Applied AI",
+      "secondary": [
+        {
+          "group": "Architecture & Engineering",
+          "items": [
+            "Offline-First Architectures",
+            "Software Design",
+            "Web Engineering",
+            "Real-Time Systems",
+            "PDF & QR Generation"
+          ]
+        },
+        {
+          "group": "DevOps & Async Processing",
+          "items": [
+            "Git",
+            "GitHub",
+            "Docker",
+            "Celery",
+            "Redis",
+            "Linux"
+          ]
+        },
+        {
+          "group": "Applied AI & Computer Vision",
+          "items": [
+            "PyTorch",
+            "TensorFlow Lite",
+            "CNN",
+            "Grounding DINO",
+            "Random Forest"
+          ]
+        }
+      ],
+      "languagesTitle": "Languages",
+      "languages": [
+        {
+          "name": "Spanish",
+          "proficiency": "Native",
+          "level": 100
+        },
+        {
+          "name": "English",
+          "proficiency": "Technical / Working proficiency (documentation, code & technical collaboration)",
+          "level": 70
+        }
+      ]
+    },
+    "contact": {
+      "sectionNumber": "05",
+      "sectionTitle": "Contact",
+      "sectionSubtitle": "Open to Full-Stack / Backend Software Engineer roles and scalable architecture engagements.",
+      "email": "",
+      "phone": "",
+      "location": "Milagro, Guayas, Ecuador",
+      "availabilityNote": "Available for remote, hybrid, or on-site roles and consulting in full-stack development, backend engineering, and offline-first systems.",
+      "ctaTitle": "Download the print-ready resume",
+      "ctaDescription": "Instantly generate an editorial A4 PDF in the active language (English or Spanish), tailored for executive review and ATS screening.",
+      "socialLinks": [
+        {
+          "label": "LinkedIn",
+          "handle": "linkedin.com/in/jaguilars5",
+          "url": "https://www.linkedin.com/in/jaguilars5",
+          "type": "linkedin"
+        },
+        {
+          "label": "GitHub",
+          "handle": "github.com/Jaguilars5",
+          "url": "https://github.com/Jaguilars5",
+          "type": "github"
+        }
+      ]
+    },
+    "pdf": {
+      "profileSection": "Professional Profile",
+      "workSection": "Professional Experience",
+      "projectsSection": "Featured Projects",
+      "educationSection": "Education",
+      "documentsSection": "Certifications & Credentials",
+      "skillsSection": "Skills & Languages",
+      "focusPrefix": "Stack:",
+      "repositoryPrefix": "Repository:",
+      "onlineCvHeading": "ONLINE RESUME & VERIFIABLE CREDENTIALS",
+      "onlineCvDescription": "Scan the QR code or open the link to explore the interactive resume (EN/ES), projects, and verifiable certificates:",
+      "footerSuffix": "Curriculum Vitae",
+      "pageOf": "Page {{current}} of {{total}}",
+      "keywords": "CV, Resume, Software Engineer, Full-Stack, Backend, React, TypeScript, Node.js, Django, Offline-First"
+    }
+  }
+}
